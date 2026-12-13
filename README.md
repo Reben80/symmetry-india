@@ -6,6 +6,8 @@ Moves that leave a pattern looking exactly the same: slides, turns (sixth, third
 
 Live site: https://reben80.github.io/symmetry-india/
 
+Color slides (hue, value, intensity, color harmonies on the same pattern, with a try-it slide): https://reben80.github.io/symmetry-india/color.html
+
 Open the site, then use the arrow keys (F for full screen).
 
 [mathartplay.org](https://mathartplay.org)
