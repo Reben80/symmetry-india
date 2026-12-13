@@ -11,3 +11,7 @@ Color slides (hue, value, intensity, color harmonies on the same pattern, with a
 Open the site, then use the arrow keys (F for full screen).
 
 [mathartplay.org](https://mathartplay.org)
+
+## Credits
+
+The color slides are based on color basics and color harmony lessons by Prof. David Carter, Professor of Art, Montgomery College, and MathArtPlay. Pattern and slides: Dr. Rebin Muhammad, MathArtPlay ([mathartplay.org](https://mathartplay.org)).
